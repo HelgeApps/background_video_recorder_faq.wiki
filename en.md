@@ -49,11 +49,11 @@ _Package_ - `com.helge.backgroundvideorecorder`
 
 An example of starting recording with **Automate**:
 
-![Automate start Background Video Recorder recording service](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_1.png)
+![Automate start Background Video Recorder recording service](https://github.com/HelgeApps/background_video_recorder_faq/raw/master/Automate_1.png)
 
 An example of starting recording with **Tasker**:
 
-![Tasker start Background Video Recorder recording service](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker%201_1.png)
-![Tasker start Background Video Recorder service](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker%202-3_1.png)
+![Tasker start Background Video Recorder recording service](https://github.com/HelgeApps/background_video_recorder_faq/raw/master/Tasker%201_1.png)
+![Tasker start Background Video Recorder service](https://github.com/HelgeApps/background_video_recorder_faq/raw/master/Tasker%202-3_1.png)
 
 p.s. on Android 11 the first start of recording from another application should occur when the screen is unlocked, because in the background you cannot start the service and use the camera right away, you need to make the application visible at least once (new restriction) - if the screen is unlocked, then on the start recording command the application will be opened (it will be visible to you) and recording will start, subsequent commands after that can be executed in the background when device is locked and screen is turned off, if you do not close the service manually. Therefore, it is better that the service constantly available in notifications so that you can execute the start recording command at any time when the screen is locked.
