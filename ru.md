@@ -43,11 +43,11 @@ _Package_ - `com.helge.backgroundvideorecorder`
 
 Пример запуска записи в **Automate**:
 
-![Automate start Background Video Recorder recording service](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_1.png)
+![Automate start Background Video Recorder recording service](https://github.com/HelgeApps/background_video_recorder_faq/raw/master/Automate_1.png)
 
 Пример запуска записи в **Tasker**:
 
-![Tasker start Background Video Recorder recording service](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker%201_1.png)
-![Tasker start Background Video Recorder service](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker%202-3_1.png)
+![Tasker start Background Video Recorder recording service](https://github.com/HelgeApps/background_video_recorder_faq/raw/master/Tasker%201_1.png)
+![Tasker start Background Video Recorder service](https://github.com/HelgeApps/background_video_recorder_faq/raw/master/Tasker%202-3_1.png)
 
 p.s. на Android 11 первый запуск записи из другого приложения должен происходить, когда экран разблокирован, т.к. в фоне нельзя запустить сервис и использовать камеру в нем, нужно сделать приложение хотя бы раз видимым (новое ограничение) - если экран разблокирован, то по команде старт записи приложение откроется (будет видно пользователю) и начнется запись, последующие команды уже можно в фоне при заблокированном и выключенном экране телефона, если не закрывать сервис вручную. Поэтому лучше, чтобы он постоянно висел в уведомлениях, чтобы можно было в любой момент команду старта записи вызывать при заблокированном экране.
