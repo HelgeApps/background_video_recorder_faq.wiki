@@ -33,6 +33,11 @@
 
 **О:** Если родная камера поддерживает 4к/8к разрешения и 60 FPS, то в этом приложении их может не быть, поскольку многие производители телефонов ограничивают доступ к ним, то есть приложения с Google Play не видят максимальные возможности камеры и не могут их использовать
 
+### В: Не работает камера в фоновом режиме, через время отключается камера в фоне.
+
+**О:** Всё зависит от вашего телефона и только, ибо ошибки системные и приложение никак их контролировать не может. Часто проблемы на Huawei и также на малоизвестных китайских телефонах. На Samsung и Pixel будет работать без проблем в фоне, а если у вас другая модель и не работает, то вывод очевиден - проблема в устройстве.
+Возможные решения: добавьте приложение в исключения оптимизации/экономии батареи и других фоновых ограничений (если доступны в вашем телефоне), чтобы приложение могло работать в фоне без остановок. Также почитайте о вашем телефоне на https://translate.google.com/translate?sl=en&tl=ru&u=https://dontkillmyapp.com/
+
 ### В: Запуск/остановка записи из другого приложения (Tasker, Automate)
 
 **О:** начать/остановить запись из другого приложения можно запустив фоновую службу (сервис) записи Background Video Recorder с помощью `Intent`:
@@ -43,11 +48,11 @@ _Package_ - `com.helge.backgroundvideorecorder`
 
 Пример запуска записи в **Automate**:
 
-![Automate start Background Video Recorder recording service](https://github.com/HelgeApps/background_video_recorder_faq/raw/master/Automate_1.png)
+![Automate start Background Video Recorder recording service](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_1.png)
 
 Пример запуска записи в **Tasker**:
 
-![Tasker start Background Video Recorder recording service](https://github.com/HelgeApps/background_video_recorder_faq/raw/master/Tasker%201_1.png)
-![Tasker start Background Video Recorder service](https://github.com/HelgeApps/background_video_recorder_faq/raw/master/Tasker%202-3_1.png)
+![Tasker start Background Video Recorder recording service](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker%201_1.png)
+![Tasker start Background Video Recorder service](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker%202-3_1.png)
 
 p.s. на Android 11 первый запуск записи из другого приложения должен происходить, когда экран разблокирован, т.к. в фоне нельзя запустить сервис и использовать камеру в нем, нужно сделать приложение хотя бы раз видимым (новое ограничение) - если экран разблокирован, то по команде старт записи приложение откроется (будет видно пользователю) и начнется запись, последующие команды уже можно в фоне при заблокированном и выключенном экране телефона, если не закрывать сервис вручную. Поэтому лучше, чтобы он постоянно висел в уведомлениях, чтобы можно было в любой момент команду старта записи вызывать при заблокированном экране.
