@@ -42,7 +42,7 @@
 
 **О:** начать/остановить запись из другого приложения можно запустив фоновую службу (сервис) записи Background Video Recorder с помощью `Intent`:
 
-_Action_ - `com.helge.backgroundvideorecorder.START_RECORDING` или `com.helge.droiddashcam.STOP_RECORDING`,
+_Action_ - `com.helge.backgroundvideorecorder.START_RECORDING` или `com.helge.backgroundvideorecorder.STOP_RECORDING`,
 
 _Package_ - `com.helge.backgroundvideorecorder`
 
