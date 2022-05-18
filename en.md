@@ -1,4 +1,4 @@
-# Droid Dashcam FAQ (answers to frequent questions):
+# Background Video Recorder FAQ (answers to frequent questions):
 
 ### Q: Video Stabilization (EIS, Electronic stabilization) is not available in the app.
 
