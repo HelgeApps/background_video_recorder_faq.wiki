@@ -42,9 +42,9 @@
 
 **О:** начать/остановить запись из другого приложения можно запустив фоновую службу (сервис) записи Background Video Recorder с помощью `Intent`:
 
-_Action_ - `com.helge.backgroundvideorecorder.START_RECORDING` или `com.helge.backgroundvideorecorder.STOP_RECORDING`,
+_Action_ - `com.helgeapps.backgroundvideorecorder.START_RECORDING` или `com.helgeapps.backgroundvideorecorder.STOP_RECORDING`,
 
-_Package_ - `com.helge.backgroundvideorecorder`
+_Package_ - `com.helgeapps.backgroundvideorecorder`
 
 Пример запуска записи в **Automate**:
 
