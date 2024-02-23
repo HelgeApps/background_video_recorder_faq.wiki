@@ -43,9 +43,9 @@ Possible solutions: add the app to exclusions for optimization/energy battery sa
 
 **A:** You can start/stop recording from another application by starting the background recording service of the Background Video Recorder using the `Intent`:
 
-_Action_ - `com.helge.backgroundvideorecorder.START_RECORDING` или `com.helge.backgroundvideorecorder.STOP_RECORDING`,
+_Action_ - `com.helgeapps.backgroundvideorecorder.START_RECORDING` или `com.helgeapps.backgroundvideorecorder.STOP_RECORDING`,
 
-_Package_ - `com.helge.backgroundvideorecorder`
+_Package_ - `com.helgeapps.backgroundvideorecorder`
 
 An example of starting recording with **Automate**:
 
