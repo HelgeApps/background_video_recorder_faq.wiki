@@ -90,14 +90,14 @@ You can also try the online tool https://fix.video/, but local repair apps are u
 **Automate:** (add **App start** action block)
 
 ![Automate - start recording](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_0.png)
-![Automate - start recording](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_1.jpg)
-![Automate - App Start settings](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_2.jpg)
+![Automate - start recording](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_1.png)
+![Automate - App Start settings](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_2.png)
 
 **Tasker:** (add **Sent Intent** action)
 
 ![Tasker - add Send Intent action](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_0.png)
-![Tasker - Action Edit part 1](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_1.jpg)
-![Tasker - Action Edit part 2](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_2.jpg)
+![Tasker - Action Edit part 1](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_1.png)
+![Tasker - Action Edit part 2](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_2.png)
 
 Both this app and your automation app must be granted the **"Appear on top"** (overlay) permission.
 
