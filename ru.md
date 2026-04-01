@@ -90,14 +90,14 @@ Samsung (S-серия) и Pixel обычно хорошо работают в ф
 **Automate:** (добавьте блок действия **App start**)
 
 ![Automate - start recording](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_0.png)
-![Automate - start recording](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_1.jpg)
-![Automate - App Start settings](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_2.jpg)
+![Automate - start recording](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_1.png)
+![Automate - App Start settings](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_2.png)
 
 **Tasker:** (добавьте действие **Send Intent**)
 
 ![Tasker - add Send Intent action](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_0.png)
-![Tasker - Action Edit part 1](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_1.jpg)
-![Tasker - Action Edit part 2](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_2.jpg)
+![Tasker - Action Edit part 1](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_1.png)
+![Tasker - Action Edit part 2](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_2.png)
 
 И приложению Background Video Recorder, и вашему приложению автоматизации нужно дать разрешение **«Поверх других приложений»** (overlay).
 
