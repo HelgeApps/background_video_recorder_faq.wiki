@@ -30,7 +30,7 @@ Most other manufacturers (especially Chinese brands) hide the ultra-wide camera 
 
 Solutions:
 - Try formatting the SD card (back up important files first).
-- Limit the maximum memory used for videos in **App → Settings → Other settings → Max memory of all videos**. Do not let the app fill the entire card.
+- Limit the maximum memory used for videos in **App → Settings → Recording Settings → Max memory of all videos**. Do not let the app fill the entire card.
 - Try a different, higher-quality SD card (better speed class or different brand).
 - Record to the phone's internal storage instead of the microSD card.
 - Some users have fixed corrupted cards by connecting them to a PC and deleting the latest problematic recordings (without full formatting).
@@ -130,5 +130,5 @@ Both this app and your automation app must be granted the **"Appear on top"** (o
 ### Q: Hide videos from media scanner so they do not appear in other gallery apps
 
 **A:** 
-- Choose a private folder (not DCIM or Movies) for recordings in **App → Settings → Other Settings**.
+- Choose a private folder (not DCIM or Movies) for recordings in **App → Settings → Recording Settings**.
 - Or create an empty file named `.nomedia` (with dot prefix) inside your recordings folder. This prevents other media apps from scanning and displaying the videos.
