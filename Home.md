@@ -20,9 +20,44 @@ Most other manufacturers (especially Chinese brands) hide the ultra-wide camera 
 
 **A:** To reduce battery usage and heat, try the following:
 
-- Lower the video resolution in **App → Settings → Video Settings → Video resolution** (default is usually 1920x1080).
+- Close other apps if possible.
+- Lower the video resolution in **App → Settings → Video Settings → Video resolution**.  
+  Higher resolution dramatically increases processing load because the app has to capture, process, and encode **far more pixels** every frame.  
+  For example:  
+  - 1080p (1920×1080) ≈ 2 million pixels per frame
+  - 4K (3840×2160) ≈ 8 million pixels per frame → **4× more pixels** (2× width × 2× height)
+  This roughly **quadruples** the GPU/CPU work for encoding, leading to much higher battery drain and heat.
 - Reduce the maximum FPS in **App → Settings → Video Settings → Max frames per second** (e.g., set to 30 or 24 instead of 60).
 - Disable audio recording (if you don't need it) in **App → Settings → Audio Settings → Audio recording**.
+
+### Q: The app, camera does not work in the background. The app turns off after a while or stops recording in the background.
+
+**A:** This is usually caused by system-level restrictions that the app cannot fully control.
+
+Samsung (S series) and Pixel devices generally handle background operation well by default.  
+However, many other devices (especially Chinese brands) may aggressively kill background apps or restrict camera and GPS usage when the screen is off.
+
+Most of these devices offer options to allow background activity and auto-launch, but they are usually **disabled by default** for newly installed apps.
+
+**Solutions:**
+- Exclude the app from battery optimization and set it to **Unrestricted** (or "Don't optimize" on some devices).
+- For Motorola, Oppo, realme, Honor and OnePlus devices, open **App → Settings → Allowing background and off-screen work** — the app shows specific instructions there.
+- Go to **App info** (long-press the app icon → App info, or via **System Settings → Apps** → select the app) → **Battery usage** section and enable **Allow background activity** (or **Allow background usage**) option.
+- In **System Settings → Battery** (check "Battery Saver", "More settings" subscreens if available), look for "Manage background apps", "Limit background activity" or "App battery management" and allow background activity, add the app to the exemption list. Disable options like "Use Manage background apps" and "Improve battery while inactive" if available.
+- Allow **Background autostart** (may also be called "Autolaunch" or "App launch") for the app in System Settings (often available on Xiaomi, Huawei, and Honor devices).
+  At **System Settings → Apps → Background autostart** or **System Settings → Battery → App launch**.
+- The app also has an option **"Automatically resume video recording after unexpected app process restart"** in **App → Settings → Recording Settings** (disabled by default). It can automatically detect when the system restarts the app and will suggest enabling this option.
+- Disable "Manage app if unused" in **App info** (this prevents the system from putting the app into deep sleep mode).
+  This is recommended if you don’t use the app for long periods but want it to start instantly when needed (for example, to begin recording right away with all previously granted permissions). Leaving this option enabled can put the app into deep sleep mode, causing delays or failures when you need it.
+- Read detailed instructions for your specific device: [https://dontkillmyapp.com/](https://dontkillmyapp.com/)
+
+![Disable battery optimization](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/battery_optimization.jpg)
+
+Allow background activity (Motorola, Oppo, realme, OnePlus) at **App info → Battery usage**:
+![Allow background activity](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/app_info_battery_usage_coloros.webp)
+
+Allow Background autostart (Xiaomi / Poco example) at **System Settings → Apps → Background autostart**:
+![Background Autostart](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/background_autostart.png)
 
 ### Q: Problems with the memory card (microSD) — does not delete files / no files visible but memory is full.
 
@@ -40,23 +75,6 @@ Solutions:
 **A:** Many phone manufacturers restrict high resolutions (4K/8K) and high frame rates (60 FPS) for third-party apps. These features are often available only in the manufacturer's native Camera app. We do not impose these limits — they are set by the manufacturer.
 
 For example, 4K and 60 FPS are available in any app on modern devices such as the Samsung S24 Ultra.
-
-### Q: The app or camera does not work in the background. The camera/app turns off after a while and an error occurs.
-
-**A:** This is usually a system-level restriction that the app cannot fully control. Some devices (especially Huawei and other Chinese brands) aggressively kill background apps or restrict camera/GPS usage.
-
-Samsung (S series) and Pixel devices generally handle background operation well.
-
-**Solutions:**
-- Exclude the app from battery optimization and set it to **Unrestricted**.
-- Disable other background restrictions if available on your phone.
-- Read more about your specific device at https://dontkillmyapp.com/
-
-![Disable battery optimization](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/battery_optimization.jpg)
-
-Allow Autostart:
-
-![Background Autostart](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/background_autostart.png)
 
 ### Q: Backup / Restore a deleted video file
 
