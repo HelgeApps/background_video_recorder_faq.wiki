@@ -103,6 +103,9 @@ You can also try the online tool https://fix.video/, but local repair apps are u
 - (empty) — toggle recording
 - `com.helgeapps.backgroundvideorecorder.START_RECORDING_SERVICE` — start the AutoStart recording service
 
+You can also add the extra parameter `CAMERA_ID` (String) to use a specific camera.
+You can find the Camera IDs in the app's camera selection popup.
+
 **Examples:**
 
 **Automate:** (add **App start** action block)
@@ -111,11 +114,23 @@ You can also try the online tool https://fix.video/, but local repair apps are u
 ![Automate - start recording](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_1.png)
 ![Automate - App Start settings](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_2.png)
 
+CAMERA_ID example:
+
+`{"CAMERA_ID": "0"}`
+
+![Automate - CAMERA_ID](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_CAMERA_ID.webp)
+
 **Tasker:** (add **Sent Intent** action)
 
 ![Tasker - add Send Intent action](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_0.png)
 ![Tasker - Action Edit part 1](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_1.png)
 ![Tasker - Action Edit part 2](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_2.png)
+
+CAMERA_ID example:
+
+`CAMERA_ID:(String) 0`
+
+![Tasker - CAMERA_ID](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_CAMERA_ID.webp)
 
 Both this app and your automation app must be granted the **"Appear on top"** (overlay) permission.
 

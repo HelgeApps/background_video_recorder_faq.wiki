@@ -103,6 +103,9 @@ Samsung (S series) и Pixel устройства в целом хорошо ра
 - (пустое) — переключить запись
 - `com.helgeapps.backgroundvideorecorder.START_RECORDING_SERVICE` — запустить службу автозаписи
 
+Также можно добавить дополнительный параметр CAMERA_ID (строка), чтобы использовать конкретную камеру.
+Идентификаторы (ID) камер можно найти во всплывающем окне выбора камеры в приложении.
+
 **Примеры:**
 
 **Automate:** (добавьте блок действия **App start**)
@@ -111,11 +114,24 @@ Samsung (S series) и Pixel устройства в целом хорошо ра
 ![Automate - start recording](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_1.png)
 ![Automate - App Start settings](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_2.png)
 
+CAMERA_ID пример:
+
+`{"CAMERA_ID": "0"}`
+
+![Automate - CAMERA_ID](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Automate_CAMERA_ID.webp)
+
+
 **Tasker:** (добавьте действие **Send Intent**)
 
 ![Tasker - add Send Intent action](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_0.png)
 ![Tasker - Action Edit part 1](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_1.png)
 ![Tasker - Action Edit part 2](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_2.png)
+
+CAMERA_ID пример:
+
+`CAMERA_ID:(String) 0`
+
+![Tasker - CAMERA_ID](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/Tasker_CAMERA_ID.webp)
 
 И приложению Background Video Recorder, и вашему приложению автоматизации нужно дать разрешение **«Поверх других приложений»** (overlay).
 
